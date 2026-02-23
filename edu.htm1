@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>تعلم HTML تفاعلي</title>
+<style>
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: linear-gradient(135deg,#1d2671,#c33764);
+    color: white;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 30px 20px;
+    background: rgba(0,0,0,0.5);
+}
+
+header h1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: rgba(0,0,0,0.3);
+    padding: 10px 0;
+}
+
+nav a {
+    color: #00ffd5;
+    text-decoration: none;
+    margin: 5px 15px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+section {
+    max-width: 900px;
+    margin: 30px auto;
+    background: rgba(0,0,0,0.3);
+    padding: 25px;
+    border-radius: 15px;
+}
+
+h2 {
+    color: #00ffd5;
+    margin-bottom: 15px;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+code, pre {
+    background: rgba(255,255,255,0.1);
+    padding: 8px 12px;
+    border-radius: 8px;
+    display: block;
+    margin: 10px 0;
+    font-family: monospace;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.step {
+    margin-bottom: 30px;
+}
+
+ul {
+    margin: 10px 0 10px 20px;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.5);
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+.button {
+    background: #00ffd5;
+    color: black;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.button:hover {
+    background: #ffd700;
+}
+
+textarea {
+    width: 100%;
+    height: 180px;
+    background: rgba(255,255,255,0.1);
+    color: white;
+    border-radius: 8px;
+    border: none;
+    padding: 10px;
+    font-family: monospace;
+    resize: vertical;
+}
+
+.output-box {
+    background: rgba(0,0,0,0.2);
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+    min-height: 100px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>تعلم HTML تفاعلي</h1>
+</header>
+
+<nav>
+    <a href="#intro">المقدمة</a>
+    <a href="#basics">الأساسيات</a>
+    <a href="#text">النصوص</a>
+    <a href="#images">الصور</a>
+    <a href="#links">الروابط</a>
+    <a href="#lists">القوائم</a>
+    <a href="#tables">الجداول</a>
+    <a href="#forms">النماذج</a>
+    <a href="#sandbox">منطقة التجربة</a>
+</nav>
+
+<section id="intro">
+    <h2>المقدمة</h2>
+    <div class="step">
+        <p>HTML هي لغة ترميز تُستخدم لبناء صفحات الإنترنت. سنتعلم هنا HTML بشكل عملي ومتدرج، مع منطقة تجريبية مباشرة لتطبيق الأكواد.</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="HTML Logo">
+    </div>
+</section>
+
+<section id="basics">
+    <h2>الأساسيات</h2>
+    <div class="step">
+        <p>كل صفحة HTML تحتوي على الهيكل التالي:</p>
+        <code>
+&lt;!DOCTYPE html&gt;<br>
+&lt;html&gt;<br>
+&nbsp;&nbsp;&lt;head&gt;&lt;title&gt;عنوان الصفحة&lt;/title&gt;&lt;/head&gt;<br>
+&nbsp;&nbsp;&lt;body&gt;المحتوى هنا&lt;/body&gt;<br>
+&lt;/html&gt;
+        </code>
+    </div>
+</section>
+
+<section id="text">
+    <h2>النصوص والعناوين</h2>
+    <div class="step">
+        <p>عناوين HTML من h1 إلى h6 والفقرات:</p>
+        <code>
+&lt;h1&gt;عنوان رئيسي&lt;/h1&gt;<br>
+&lt;h2&gt;عنوان فرعي&lt;/h2&gt;<br>
+&lt;p&gt;فقرة نصية هنا.&lt;/p&gt;
+        </code>
+    </div>
+</section>
+
+<section id="images">
+    <h2>الصور</h2>
+    <div class="step">
+        <p>إضافة صورة:</p>
+        <code>
+&lt;img src="image.jpg" alt="شرح الصورة"&gt;
+        </code>
+        <img src="https://www.w3schools.com/html/pic_mountain.jpg" alt="صورة مثال">
+    </div>
+</section>
+
+<section id="links">
+    <h2>الروابط</h2>
+    <div class="step">
+        <p>لإضافة رابط:</p>
+        <code>
+&lt;a href="https://www.example.com"&gt;اضغط هنا&lt;/a&gt;
+        </code>
+        <p>مثال: <a href="https://www.w3schools.com" target="_blank">اذهب إلى W3Schools</a></p>
+    </div>
+</section>
+
+<section id="lists">
+    <h2>القوائم</h2>
+    <div class="step">
+        <p>قوائم مرتبة وغير مرتبة:</p>
+        <code>
+&lt;ul&gt;&lt;li&gt;عنصر&lt;/li&gt;&lt;/ul&gt;<br>
+&lt;ol&gt;&lt;li&gt;عنصر&lt;/li&gt;&lt;/ol&gt;
+        </code>
+    </div>
+</section>
+
+<section id="tables">
+    <h2>الجداول</h2>
+    <div class="step">
+        <p>مثال على جدول:</p>
+        <code>
+&lt;table border="1"&gt;<br>
+&nbsp;&nbsp;&lt;tr&gt;&lt;th&gt;اسم&lt;/th&gt;&lt;th&gt;عمر&lt;/th&gt;&lt;/tr&gt;<br>
+&nbsp;&nbsp;&lt;tr&gt;&lt;td&gt;أحمد&lt;/td&gt;&lt;td&gt;25&lt;/td&gt;&lt;/tr&gt;<br>
+&lt;/table&gt;
+        </code>
+    </div>
+</section>
+
+<section id="forms">
+    <h2>النماذج Forms</h2>
+    <div class="step">
+        <p>نموذج بسيط:</p>
+        <code>
+&lt;form&gt;<br>
+&nbsp;&nbsp;&lt;label&gt;الاسم:&lt;/label&gt;&lt;input type="text"&gt;<br>
+&nbsp;&nbsp;&lt;input type="submit" value="إرسال"&gt;<br>
+&lt;/form&gt;
+        </code>
+    </div>
+</section>
+
+<section id="sandbox">
+    <h2>منطقة التجربة – جرّب أكوادك هنا</h2>
+    <p>اكتب أكواد HTML في المربع أدناه واضغط على زر <strong>تشغيل الكود</strong> لرؤية النتيجة مباشرة.</p>
+    <textarea id="htmlInput" placeholder="اكتب كود HTML هنا...">
+<p>مرحباً! اكتب كود HTML لتجربة.</p>
+    </textarea>
+    <button class="button" onclick="runHTML()">تشغيل الكود</button>
+    <div class="output-box" id="outputBox"></div>
+</section>
+
+<script>
+function runHTML(){
+    let code = document.getElementById('htmlInput').value;
+    document.getElementById('outputBox').innerHTML = code;
+}
+</script>
+
+<div class="footer">
+    <p>تم تصميم الموقع التعليمي بواسطة يوسف 🚀 | HTML تفاعلي بالكامل</p>
+</div>
+
+</body>
+</html>
+
